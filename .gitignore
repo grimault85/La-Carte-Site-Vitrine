@@ -1,0 +1,15 @@
+# Dépendances
+vendor/
+
+# Fichiers sensibles
+send-diagnostic.php
+config.php
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Éditeurs
+.vscode/
+.idea/
+*.swp

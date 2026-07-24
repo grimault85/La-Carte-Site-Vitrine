@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /send-diagnostic.php
+
+Sitemap: https://www.lacarte-conseil.fr/sitemap.xml

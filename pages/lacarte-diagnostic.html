@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title data-fr="Diagnostic Gratuit — Audit de Carte Restaurant en 8 Questions | La Carte" data-en="Free Diagnostic — Restaurant Menu Audit in 8 Questions | La Carte">Diagnostic Gratuit — Audit de Carte Restaurant en 8 Questions | La Carte</title>
+<meta name="description" content="Répondez à 8 questions en 5 minutes et recevez une première analyse de votre carte et un plan d'action personnalisé. Gratuit, sans engagement." data-en-content="Answer 8 questions in 5 minutes and receive an initial analysis of your menu and a personalized action plan. Free, no commitment." />
+<link rel="canonical" href="https://www.lacarte-conseil.fr/pages/lacarte-diagnostic.html" />
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400;1,600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+<style>
+  :root {
+    --bg: #0D1520;
+    --bg2: #0a1118;
+    --gold: #C9A84C;
+    --gold-dim: rgba(201,168,76,0.15);
+    --gold-border: rgba(201,168,76,0.25);
+    --cream: #EDE7C8;
+    --cream-dim: rgba(237,231,200,0.55);
+    --cream-faint: rgba(237,231,200,0.15);
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--cream);
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  /* BARRE TOP */
+  .topbar {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    background: rgba(10,17,24,0.95);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--gold-border);
+    padding: 14px 40px;
+    display: flex; align-items: center; gap: 16px;
+  }
+  .topbar-logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+  .logo-icon svg { width: 32px; height: 39px; }
+  .logo-text .la { font-family: 'Poppins', sans-serif; font-size: 10px; font-weight: 300; color: var(--gold); letter-spacing: 4px; line-height: 1; }
+  .logo-text .carte { font-family: 'Poppins', sans-serif; font-size: 20px; font-weight: 700; color: var(--cream); letter-spacing: 1px; line-height: 1; }
+  .topbar-sep { width: 1px; height: 32px; background: var(--gold-border); margin: 0 8px; }
+  .topbar-sub { font-size: 10px; font-weight: 600; color: var(--gold); letter-spacing: 3px; opacity: 0.8; }
+
+  /* LANG TOGGLE */
+  .lang-toggle { margin-left: auto; width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--gold-border); background: rgba(255,255,255,0.03); display: flex; align-items: center; justify-content: center; font-size: 15px; line-height: 1; cursor: pointer; transition: border-color .25s, transform .2s; flex-shrink: 0; padding: 0; overflow: hidden; }
+  .lang-toggle:hover { border-color: var(--gold); transform: scale(1.08); }
+  .lang-toggle span { display: block; pointer-events: none; width: 100%; height: 100%; }
+  .lang-toggle span[hidden] { display: none; }
+  .lang-toggle svg { display: block; width: 100%; height: 100%; }
+  [lang="en"][hidden] { display: none; }
+
+  /* HERO */
+  .hero { padding: 140px 40px 60px; max-width: 780px; margin: 0 auto; text-align: center; }
+  .hero-tag {
+    display: inline-block; font-size: 10px; font-weight: 700; letter-spacing: 3px;
+    color: var(--gold); border: 1px solid var(--gold-border);
+    padding: 6px 16px; border-radius: 2px; margin-bottom: 28px;
+    opacity: 0; animation: fadeUp 0.6s 0.1s forwards;
+  }
+  .hero h1 {
+    font-family: 'Lora', serif; font-size: clamp(32px, 5vw, 52px);
+    font-weight: 400; line-height: 1.2; color: var(--cream); margin-bottom: 20px;
+    opacity: 0; animation: fadeUp 0.6s 0.25s forwards;
+  }
+  .hero h1 em { color: var(--gold); font-style: italic; }
+  .hero p {
+    font-size: 16px; font-weight: 300; line-height: 1.8;
+    color: var(--cream-dim); max-width: 560px; margin: 0 auto 40px;
+    opacity: 0; animation: fadeUp 0.6s 0.4s forwards;
+  }
+  .hero-pills {
+    display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; margin-bottom: 48px;
+    opacity: 0; animation: fadeUp 0.6s 0.55s forwards;
+  }
+  .pill {
+    font-size: 12px; font-weight: 500; letter-spacing: 1px;
+    color: var(--cream-dim); background: var(--cream-faint);
+    border: 1px solid var(--gold-border); padding: 6px 14px; border-radius: 2px;
+  }
+  .hero-line {
+    width: 60px; height: 1px; background: var(--gold); margin: 0 auto 48px;
+    opacity: 0; animation: fadeUp 0.6s 0.65s forwards;
+  }
+
+  /* FORM CARD */
+  .form-wrap { max-width: 720px; margin: 0 auto; padding: 0 40px 80px; }
+  .form-card {
+    background: rgba(255,255,255,0.02); border: 1px solid var(--gold-border);
+    border-radius: 4px; overflow: hidden;
+    opacity: 0; animation: fadeUp 0.7s 0.7s forwards;
+  }
+  .form-card-header {
+    background: rgba(201,168,76,0.08); border-bottom: 1px solid var(--gold-border);
+    padding: 20px 36px; display: flex; align-items: center; gap: 12px;
+  }
+  .form-card-header span { font-size: 11px; font-weight: 600; letter-spacing: 3px; color: var(--gold); opacity: 0.9; }
+  .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--gold); opacity: 0.5; }
+
+  form { padding: 36px; display: flex; flex-direction: column; gap: 28px; }
+
+  .step { display: none; flex-direction: column; gap: 24px; }
+  .step.active { display: flex; animation: fadeUp 0.4s forwards; }
+  .step-label { font-size: 10px; font-weight: 700; letter-spacing: 3px; color: var(--gold); opacity: 0.7; margin-bottom: -12px; }
+  .step-title { font-family: 'Lora', serif; font-size: 22px; font-weight: 400; color: var(--cream); line-height: 1.4; }
+  .step-title em { color: var(--gold); font-style: italic; }
+
+  .field { display: flex; flex-direction: column; gap: 8px; }
+  .field label { font-size: 13px; font-weight: 500; color: var(--cream-dim); letter-spacing: 0.3px; }
+  .field input, .field select, .field textarea {
+    background: rgba(255,255,255,0.03); border: 1px solid var(--gold-border);
+    border-radius: 3px; color: var(--cream); font-family: 'Poppins', sans-serif;
+    font-size: 14px; font-weight: 300; padding: 13px 16px; outline: none;
+    transition: border-color 0.2s, background 0.2s; width: 100%;
+  }
+  .field input:focus, .field select:focus, .field textarea:focus {
+    border-color: var(--gold); background: rgba(201,168,76,0.05);
+  }
+  .field input::placeholder, .field textarea::placeholder { color: rgba(237,231,200,0.25); }
+  .field select option { background: #0D1520; color: var(--cream); }
+  .field textarea { resize: vertical; min-height: 90px; }
+  .fields-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+
+  .radio-group { display: flex; flex-direction: column; gap: 10px; }
+  .radio-card {
+    display: flex; align-items: flex-start; gap: 14px;
+    border: 1px solid var(--gold-border); border-radius: 3px; padding: 16px 18px;
+    cursor: pointer; transition: all 0.2s; background: transparent;
+  }
+  .radio-card:hover { border-color: var(--gold); background: rgba(201,168,76,0.04); }
+  .radio-card input[type="radio"] { display: none; }
+  .radio-card.selected { border-color: var(--gold); background: rgba(201,168,76,0.08); }
+  .radio-dot {
+    width: 18px; height: 18px; border-radius: 50%; border: 1.5px solid var(--gold-border);
+    flex-shrink: 0; margin-top: 2px; display: flex; align-items: center; justify-content: center;
+    transition: all 0.2s;
+  }
+  .radio-card.selected .radio-dot { border-color: var(--gold); background: var(--gold); }
+  .radio-card.selected .radio-dot::after { content: ''; width: 6px; height: 6px; border-radius: 50%; background: var(--bg); }
+  .radio-content .rc-title { font-size: 14px; font-weight: 500; color: var(--cream); }
+  .radio-content .rc-desc { font-size: 12px; font-weight: 300; color: var(--cream-dim); margin-top: 3px; }
+
+  .progress-wrap { padding: 0 36px; }
+  .progress-track { height: 2px; background: rgba(201,168,76,0.12); border-radius: 2px; margin-bottom: 10px; }
+  .progress-bar { height: 100%; background: var(--gold); border-radius: 2px; transition: width 0.4s ease; }
+  .progress-label { font-size: 11px; font-weight: 500; color: var(--gold); opacity: 0.6; letter-spacing: 1px; }
+
+  .form-nav {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 24px 36px; border-top: 1px solid var(--gold-border);
+    background: rgba(201,168,76,0.03);
+  }
+  .btn-back {
+    font-family: 'Poppins', sans-serif; font-size: 13px; font-weight: 500;
+    color: var(--cream-dim); background: none; border: none; cursor: pointer;
+    letter-spacing: 0.5px; display: flex; align-items: center; gap: 6px; transition: color 0.2s;
+  }
+  .btn-back:hover { color: var(--cream); }
+  .btn-back.hidden { visibility: hidden; }
+  .btn-next {
+    font-family: 'Poppins', sans-serif; font-size: 13px; font-weight: 600;
+    color: var(--bg); background: var(--gold); border: none; border-radius: 3px;
+    padding: 13px 28px; cursor: pointer; letter-spacing: 1px;
+    display: flex; align-items: center; gap: 8px; transition: all 0.2s;
+  }
+  .btn-next:hover { background: #d4b05a; transform: translateY(-1px); }
+  .btn-next:active { transform: translateY(0); }
+
+  .success-screen {
+    display: none; flex-direction: column; align-items: center;
+    text-align: center; padding: 60px 36px; gap: 20px;
+  }
+  .success-screen.active { display: flex; animation: fadeUp 0.5s forwards; }
+  .success-icon {
+    width: 64px; height: 64px; border-radius: 50%; border: 1.5px solid var(--gold);
+    display: flex; align-items: center; justify-content: center; margin-bottom: 8px;
+  }
+  .success-icon svg { width: 28px; height: 28px; }
+  .success-screen h2 { font-family: 'Lora', serif; font-size: 28px; font-weight: 400; color: var(--cream); }
+  .success-screen p { font-size: 15px; font-weight: 300; color: var(--cream-dim); line-height: 1.7; max-width: 420px; }
+  .success-detail {
+    background: rgba(201,168,76,0.08); border: 1px solid var(--gold-border);
+    border-radius: 3px; padding: 16px 24px; margin-top: 8px;
+    font-size: 13px; font-weight: 400; color: var(--gold); letter-spacing: 0.5px;
+  }
+
+  .footer-acro {
+    text-align: center; padding: 32px; border-top: 1px solid var(--gold-border);
+    display: flex; justify-content: center; gap: 24px; flex-wrap: wrap;
+  }
+  .acro-item { display: flex; gap: 4px; font-size: 10px; letter-spacing: 2px; }
+  .acro-letter { color: var(--gold); font-weight: 700; }
+  .acro-rest { color: var(--cream-dim); }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(16px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  @media (max-width: 600px) {
+    .hero { padding: 120px 24px 40px; }
+    .form-wrap { padding: 0 16px 60px; }
+    form { padding: 24px; }
+    .form-nav { padding: 18px 24px; }
+    .fields-row { grid-template-columns: 1fr; }
+    .progress-wrap { padding: 0 24px; }
+    .topbar { padding: 14px 20px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- TOPBAR -->
+<header class="topbar">
+  <a class="topbar-logo" href="../index.html">
+    <div class="logo-icon">
+      <svg viewBox="0 0 44 54" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="1" y="1" width="42" height="52" rx="3" stroke="#C9A84C" stroke-width="1.8"/>
+        <polyline points="29,1 29,13 43,13" stroke="#C9A84C" stroke-width="1.5" fill="none"/>
+        <line x1="8" y1="24" x2="36" y2="24" stroke="#C9A84C" stroke-width="1.3" stroke-opacity="0.75"/>
+        <line x1="8" y1="32" x2="36" y2="32" stroke="#C9A84C" stroke-width="1.3" stroke-opacity="0.75"/>
+        <line x1="8" y1="40" x2="24" y2="40" stroke="#C9A84C" stroke-width="1.3" stroke-opacity="0.75"/>
+      </svg>
+    </div>
+    <div class="logo-text">
+      <div class="la">LA</div>
+      <div class="carte">CARTE</div>
+    </div>
+  </a>
+  <div class="topbar-sep"></div>
+  <span class="topbar-sub"><span lang="fr">CONSEIL RESTAURANT</span><span lang="en" hidden>RESTAURANT CONSULTING</span></span>
+  <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch to English">
+    <span class="flag-fr" aria-hidden="true"><svg viewBox="0 0 3 2" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><rect width="1" height="2" fill="#0055A4"/><rect x="1" width="1" height="2" fill="#F5F5F5"/><rect x="2" width="1" height="2" fill="#EF4135"/></svg></span>
+    <span class="flag-en" aria-hidden="true" hidden><svg viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><rect width="60" height="30" fill="#00247d"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#cf142b" stroke-width="2"/><path d="M30,0 V30 M0,15 H60" stroke="#fff" stroke-width="10"/><path d="M30,0 V30 M0,15 H60" stroke="#cf142b" stroke-width="6"/></svg></span>
+  </button>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-tag"><span lang="fr">DIAGNOSTIC GRATUIT</span><span lang="en" hidden>FREE DIAGNOSTIC</span></div>
+  <h1><span lang="fr">20 minutes pour savoir où va <em>vraiment</em> votre argent.</span><span lang="en" hidden>20 minutes to find out where your money is <em>really</em> going.</span></h1>
+  <p><span lang="fr">Répondez à quelques questions avant notre échange. Je pourrai ainsi identifier vos premiers leviers de gain dès les premières minutes de l'appel.</span><span lang="en" hidden>Answer a few questions before our call. This lets me identify your first opportunities for gains from the very first minutes of the conversation.</span></p>
+  <div class="hero-pills">
+    <span class="pill"><span lang="fr">Sans engagement</span><span lang="en" hidden>No commitment</span></span>
+    <span class="pill"><span lang="fr">100% confidentiel</span><span lang="en" hidden>100% confidential</span></span>
+    <span class="pill"><span lang="fr">Plan d'action inclus</span><span lang="en" hidden>Action plan included</span></span>
+  </div>
+  <div class="hero-line"></div>
+</section>
+
+<!-- FORM -->
+<div class="form-wrap">
+  <div class="form-card">
+    <div class="form-card-header">
+      <div class="dot"></div>
+      <span><span lang="fr">PRÉ-DIAGNOSTIC · LA CARTE ADVISORY</span><span lang="en" hidden>PRE-DIAGNOSTIC · LA CARTE ADVISORY</span></span>
+    </div>
+
+    <div class="progress-wrap" style="padding-top:20px;">
+      <div class="progress-track"><div class="progress-bar" id="progressBar" style="width:20%"></div></div>
+      <div class="progress-label" id="progressLabel"><span lang="fr">Étape 1 sur 5</span><span lang="en" hidden>Step 1 of 5</span></div>
+    </div>
+
+    <form id="diagForm" novalidate>
+
+      <!-- STEP 1 -->
+      <div class="step active" id="step1">
+        <div class="step-label"><span lang="fr">ÉTAPE 01</span><span lang="en" hidden>STEP 01</span></div>
+        <div class="step-title"><span lang="fr">Faisons connaissance.</span><span lang="en" hidden>Let's get acquainted.</span></div>
+        <div class="fields-row">
+          <div class="field"><label><span lang="fr">Prénom et nom *</span><span lang="en" hidden>First and last name *</span></label><input type="text" id="nom" placeholder="Anthony Grimault" data-en-placeholder="Anthony Grimault" required/></div>
+          <div class="field"><label><span lang="fr">Votre établissement</span><span lang="en" hidden>Your establishment</span></label><input type="text" id="etablissement" placeholder="Le Bistrot du Port" data-en-placeholder="The Harbor Bistro"/></div>
+        </div>
+        <div class="fields-row">
+          <div class="field"><label><span lang="fr">Email *</span><span lang="en" hidden>Email *</span></label><input type="email" id="email" placeholder="contact@monrestaurant.fr" data-en-placeholder="contact@myrestaurant.com" required/></div>
+          <div class="field"><label><span lang="fr">Téléphone</span><span lang="en" hidden>Phone</span></label><input type="tel" id="tel" placeholder="+33 6 00 00 00 00" data-en-placeholder="+33 6 00 00 00 00"/></div>
+        </div>
+      </div>
+
+      <!-- STEP 2 -->
+      <div class="step" id="step2">
+        <div class="step-label"><span lang="fr">ÉTAPE 02</span><span lang="en" hidden>STEP 02</span></div>
+        <div class="step-title"><span lang="fr">Votre activité <em>en chiffres.</em></span><span lang="en" hidden>Your business <em>in numbers.</em></span></div>
+        <div class="fields-row">
+          <div class="field"><label><span lang="fr">Ticket moyen actuel (€)</span><span lang="en" hidden>Current average check (€)</span></label><input type="number" id="ticket" placeholder="ex : 28" data-en-placeholder="e.g. 28"/></div>
+          <div class="field"><label><span lang="fr">Couverts par semaine (estimation)</span><span lang="en" hidden>Covers per week (estimate)</span></label><input type="number" id="couverts" placeholder="ex : 250" data-en-placeholder="e.g. 250"/></div>
+        </div>
+        <div class="fields-row">
+          <div class="field"><label><span lang="fr">Nombre de références sur la carte</span><span lang="en" hidden>Number of items on the menu</span></label><input type="number" id="references" placeholder="ex : 18" data-en-placeholder="e.g. 18"/></div>
+          <div class="field">
+            <label><span lang="fr">Connaissez-vous votre food cost ?</span><span lang="en" hidden>Do you know your food cost?</span></label>
+            <select id="foodcost">
+              <option value="" data-en="-- Select --">-- Sélectionner --</option>
+              <option value="Oui, précisément" data-en="Yes, precisely">Oui, précisément</option>
+              <option value="Approximativement" data-en="Roughly">Approximativement</option>
+              <option value="Non, pas du tout" data-en="No, not at all">Non, pas du tout</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- STEP 3 -->
+      <div class="step" id="step3">
+        <div class="step-label"><span lang="fr">ÉTAPE 03</span><span lang="en" hidden>STEP 03</span></div>
+        <div class="step-title"><span lang="fr">Ce que vous <em>ressentez</em> sur le terrain.</span><span lang="en" hidden>What you <em>feel</em> on the ground.</span></div>
+        <div class="field">
+          <label><span lang="fr">Avez-vous l'impression que certains plats tirent votre résultat vers le bas ?</span><span lang="en" hidden>Do you feel that some dishes are dragging your results down?</span></label>
+          <div class="radio-group">
+            <label class="radio-card" onclick="selectRadio(this,'plats_pieges','Oui clairement')">
+              <input type="radio" name="plats_pieges" value="Oui clairement"/>
+              <div class="radio-dot"></div>
+              <div class="radio-content"><div class="rc-title"><span lang="fr">Oui, clairement</span><span lang="en" hidden>Yes, clearly</span></div><div class="rc-desc"><span lang="fr">Je sais lesquels mais je ne sais pas quoi en faire</span><span lang="en" hidden>I know which ones but I don't know what to do about it</span></div></div>
+            </label>
+            <label class="radio-card" onclick="selectRadio(this,'plats_pieges','Je me le demande')">
+              <input type="radio" name="plats_pieges" value="Je me le demande"/>
+              <div class="radio-dot"></div>
+              <div class="radio-content"><div class="rc-title"><span lang="fr">Je me le demande</span><span lang="en" hidden>I wonder</span></div><div class="rc-desc"><span lang="fr">J'ai des doutes mais aucune certitude</span><span lang="en" hidden>I have doubts but no certainty</span></div></div>
+            </label>
+            <label class="radio-card" onclick="selectRadio(this,'plats_pieges','Non')">
+              <input type="radio" name="plats_pieges" value="Non"/>
+              <div class="radio-dot"></div>
+              <div class="radio-content"><div class="rc-title"><span lang="fr">Non, pas à ma connaissance</span><span lang="en" hidden>No, not to my knowledge</span></div><div class="rc-desc"><span lang="fr">Tout semble équilibré</span><span lang="en" hidden>Everything seems balanced</span></div></div>
+            </label>
+          </div>
+        </div>
+        <div class="field">
+          <label><span lang="fr">Quel est votre principal défi en ce moment ?</span><span lang="en" hidden>What's your main challenge right now?</span></label>
+          <select id="defi">
+            <option value="" data-en="-- Select --">-- Sélectionner --</option>
+            <option value="Améliorer mes marges" data-en="Improve my margins">Améliorer mes marges</option>
+            <option value="Augmenter mon chiffre d'affaires" data-en="Increase my revenue">Augmenter mon chiffre d'affaires</option>
+            <option value="Maîtriser mes charges" data-en="Control my costs">Maîtriser mes charges</option>
+            <option value="Retravailler ma carte" data-en="Rework my menu">Retravailler ma carte</option>
+            <option value="Comprendre pourquoi ça ne décolle pas" data-en="Understand why it's not taking off">Comprendre pourquoi ça ne décolle pas</option>
+            <option value="Autre" data-en="Other">Autre</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- STEP 4 -->
+      <div class="step" id="step4">
+        <div class="step-label"><span lang="fr">ÉTAPE 04</span><span lang="en" hidden>STEP 04</span></div>
+        <div class="step-title"><span lang="fr">Un peu de <em>contexte.</em></span><span lang="en" hidden>A bit of <em>context.</em></span></div>
+        <div class="field">
+          <label><span lang="fr">Depuis combien de temps vous posez-vous ces questions ?</span><span lang="en" hidden>How long have you been asking yourself these questions?</span></label>
+          <div class="radio-group">
+            <label class="radio-card" onclick="selectRadio(this,'duree','Depuis peu')">
+              <input type="radio" name="duree" value="Depuis peu"/>
+              <div class="radio-dot"></div>
+              <div class="radio-content"><div class="rc-title"><span lang="fr">Depuis peu</span><span lang="en" hidden>Not long</span></div><div class="rc-desc"><span lang="fr">Moins de 3 mois</span><span lang="en" hidden>Less than 3 months</span></div></div>
+            </label>
+            <label class="radio-card" onclick="selectRadio(this,'duree','Quelques mois')">
+              <input type="radio" name="duree" value="Quelques mois"/>
+              <div class="radio-dot"></div>
+              <div class="radio-content"><div class="rc-title"><span lang="fr">Quelques mois</span><span lang="en" hidden>A few months</span></div><div class="rc-desc"><span lang="fr">Entre 3 et 12 mois</span><span lang="en" hidden>Between 3 and 12 months</span></div></div>
+            </label>
+            <label class="radio-card" onclick="selectRadio(this,'duree','Trop longtemps')">
+              <input type="radio" name="duree" value="Trop longtemps"/>
+              <div class="radio-dot"></div>
+              <div class="radio-content"><div class="rc-title"><span lang="fr">Trop longtemps</span><span lang="en" hidden>Too long</span></div><div class="rc-desc"><span lang="fr">Plus d'un an</span><span lang="en" hidden>More than a year</span></div></div>
+            </label>
+          </div>
+        </div>
+        <div class="field">
+          <label><span lang="fr">Un élément important à me préciser avant notre échange ? (optionnel)</span><span lang="en" hidden>Anything important to tell me before our call? (optional)</span></label>
+          <textarea id="precision" placeholder="Contexte particulier, saisonnalité, projet en cours…" data-en-placeholder="Special context, seasonality, ongoing project…"></textarea>
+        </div>
+      </div>
+
+      <!-- STEP 5 -->
+      <div class="step" id="step5">
+        <div class="step-label"><span lang="fr">ÉTAPE 05</span><span lang="en" hidden>STEP 05</span></div>
+        <div class="step-title"><span lang="fr">Comment souhaitez-vous <em>recevoir votre diagnostic ?</em></span><span lang="en" hidden>How would you like to <em>receive your diagnostic?</em></span></div>
+        <div class="radio-group">
+          <label class="radio-card" onclick="selectRadio(this,'format','Appel 20 minutes')">
+            <input type="radio" name="format" value="Appel 20 minutes"/>
+            <div class="radio-dot"></div>
+            <div class="radio-content">
+              <div class="rc-title"><span lang="fr">Appel de 20 minutes</span><span lang="en" hidden>20-minute call</span></div>
+              <div class="rc-desc"><span lang="fr">On échange en direct, je vous présente mes observations et vos premières pistes d'action. Recommandé.</span><span lang="en" hidden>We talk live, I walk you through my observations and your first opportunities for action. Recommended.</span></div>
+            </div>
+          </label>
+          <label class="radio-card" onclick="selectRadio(this,'format','Retour par mail')">
+            <input type="radio" name="format" value="Retour par mail"/>
+            <div class="radio-dot"></div>
+            <div class="radio-content">
+              <div class="rc-title"><span lang="fr">Retour par mail</span><span lang="en" hidden>Feedback by email</span></div>
+              <div class="rc-desc"><span lang="fr">Je vous envoie une analyse écrite sous 48h avec vos points d'attention et recommandations.</span><span lang="en" hidden>I'll send you a written analysis within 48h with your points of attention and recommendations.</span></div>
+            </div>
+          </label>
+        </div>
+        <div class="field" id="creneauField" style="display:none;">
+          <label><span lang="fr">Vos disponibilités pour l'appel</span><span lang="en" hidden>Your availability for the call</span></label>
+          <input type="text" id="creneau" placeholder="ex : Mardi et jeudi matin, à partir de 9h" data-en-placeholder="e.g. Tuesday and Thursday mornings, from 9am"/>
+        </div>
+      </div>
+
+    </form>
+
+    <!-- SUCCESS -->
+    <div class="success-screen" id="successScreen">
+      <div class="success-icon">
+        <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M5 14l6 6L23 8" stroke="#C9A84C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <h2><span lang="fr">Demande reçue.</span><span lang="en" hidden>Request received.</span></h2>
+      <p><span lang="fr">Merci pour vos réponses. Je reviens vers vous dans les <strong>24 heures</strong> pour confirmer notre échange ou vous envoyer votre analyse.</span><span lang="en" hidden>Thank you for your answers. I'll get back to you within <strong>24 hours</strong> to confirm our call or send you your analysis.</span></p>
+      <div class="success-detail" id="successDetail">Diagnostic par appel · Réponse sous 24h</div>
+    </div>
+
+    <div id="formError" style="display:none;padding:12px 36px;font-size:12px;color:#c06060;background:rgba(192,96,96,0.08);border-top:1px solid rgba(192,96,96,0.2);text-align:center;">
+      <span lang="fr">Une erreur est survenue lors de l'envoi. Vérifiez votre connexion et réessayez.</span><span lang="en" hidden>An error occurred while sending. Check your connection and try again.</span>
+    </div>
+    <div class="form-nav" id="formNav">
+      <button type="button" class="btn-back hidden" id="btnBack"><span lang="fr">← Retour</span><span lang="en" hidden>← Back</span></button>
+      <button type="button" class="btn-next" id="btnNext"><span lang="fr">Continuer →</span><span lang="en" hidden>Continue →</span></button>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer-acro">
+  <div class="acro-item"><span class="acro-letter">C</span><span class="acro-rest"><span lang="fr">ONSEIL</span><span lang="en" hidden>ONSULTING</span></span></div>
+  <div class="acro-item"><span class="acro-letter">A</span><span class="acro-rest"><span lang="fr">NALYSE</span><span lang="en" hidden>NALYSIS</span></span></div>
+  <div class="acro-item"><span class="acro-letter">R</span><span class="acro-rest"><span lang="fr">ECETTE</span><span lang="en" hidden>EVENUE</span></span></div>
+  <div class="acro-item"><span class="acro-letter">T</span><span class="acro-rest"><span lang="fr">ACTIQUE</span><span lang="en" hidden>ACTICS</span></span></div>
+  <div class="acro-item"><span class="acro-letter">E</span><span class="acro-rest"><span lang="fr">XPLOITATION</span><span lang="en" hidden>XECUTION</span></span></div>
+</footer>
+
+<script>
+  const TOTAL = 5;
+  let current = 1;
+
+  function selectRadio(card, name, value) {
+    document.querySelectorAll('.radio-card').forEach(c => {
+      if (c.querySelector(`input[name="${name}"]`)) c.classList.remove('selected');
+    });
+    card.classList.add('selected');
+    card.querySelector('input[type="radio"]').checked = true;
+    if (name === 'format') {
+      document.getElementById('creneauField').style.display = value === 'Appel 20 minutes' ? 'flex' : 'none';
+    }
+  }
+
+  const I18N = {
+    fr: {
+      step: (n, t) => `Étape ${n} sur ${t}`,
+      back: '← Retour',
+      next: 'Continuer →',
+      submit: 'Envoyer ma demande →',
+      sending: 'Envoi en cours…',
+      retry: 'Réessayer →',
+      successCall: 'Diagnostic par appel · Confirmation sous 24h',
+      successMail: 'Diagnostic par mail · Analyse envoyée sous 48h',
+    },
+    en: {
+      step: (n, t) => `Step ${n} of ${t}`,
+      back: '← Back',
+      next: 'Continue →',
+      submit: 'Send my request →',
+      sending: 'Sending…',
+      retry: 'Retry →',
+      successCall: 'Diagnostic by call · Confirmation within 24h',
+      successMail: 'Diagnostic by email · Analysis sent within 48h',
+    },
+  };
+  function curLang() { return document.documentElement.lang === 'en' ? 'en' : 'fr'; }
+
+  function updateProgress() {
+    document.getElementById('progressBar').style.width = (current / TOTAL * 100) + '%';
+    document.getElementById('progressLabel').textContent = I18N[curLang()].step(current, TOTAL);
+  }
+
+  function showStep(n) {
+    document.querySelectorAll('.step').forEach(s => s.classList.remove('active'));
+    document.getElementById('step' + n).classList.add('active');
+    document.getElementById('btnBack').classList.toggle('hidden', n === 1);
+    document.getElementById('btnNext').textContent = n === TOTAL ? I18N[curLang()].submit : I18N[curLang()].next;
+    updateProgress();
+  }
+
+  function refreshDynamicText() {
+    const t = I18N[curLang()];
+    document.getElementById('progressLabel').textContent = t.step(current, TOTAL);
+    if (!document.getElementById('successScreen').classList.contains('active')) {
+      const btnNext = document.getElementById('btnNext');
+      if (!btnNext.disabled) btnNext.textContent = current === TOTAL ? t.submit : t.next;
+    }
+    document.getElementById('btnBack').textContent = t.back;
+  }
+
+  document.getElementById('btnNext').addEventListener('click', () => {
+    if (current === 1) {
+      const nom = document.getElementById('nom').value.trim();
+      const email = document.getElementById('email').value.trim();
+      if (!nom || !email) {
+        document.getElementById('nom').style.borderColor = nom ? '' : '#e05050';
+        document.getElementById('email').style.borderColor = email ? '' : '#e05050';
+        return;
+      }
+    }
+    if (current < TOTAL) { current++; showStep(current); }
+    else { submitForm(); }
+  });
+
+  document.getElementById('btnBack').addEventListener('click', () => {
+    if (current > 1) { current--; showStep(current); }
+  });
+
+  async function submitForm() {
+    const btnNext = document.getElementById('btnNext');
+    btnNext.textContent = I18N[curLang()].sending;
+    btnNext.disabled = true;
+
+    const format = document.querySelector('input[name="format"]:checked');
+    const plats  = document.querySelector('input[name="plats_pieges"]:checked');
+    const duree  = document.querySelector('input[name="duree"]:checked');
+
+    const data = {
+      nom:           document.getElementById('nom').value.trim(),
+      etablissement: document.getElementById('etablissement').value.trim(),
+      email:         document.getElementById('email').value.trim(),
+      tel:           document.getElementById('tel').value.trim(),
+      ticket:        document.getElementById('ticket').value.trim(),
+      couverts:      document.getElementById('couverts').value.trim(),
+      references:    document.getElementById('references').value.trim(),
+      foodcost:      document.getElementById('foodcost').value,
+      plats_pieges:  plats  ? plats.value  : 'Non renseigné',
+      defi:          document.getElementById('defi').value,
+      duree:         duree  ? duree.value  : 'Non renseigné',
+      precision:     document.getElementById('precision').value.trim(),
+      format:        format ? format.value : 'Non renseigné',
+      creneau:       document.getElementById('creneau').value.trim(),
+    };
+
+    try {
+      const res = await fetch('../send-diagnostic.php', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(data),
+      });
+      const json = await res.json();
+      if (!json.success) throw new Error(json.message || 'Erreur serveur');
+    } catch (e) {
+      document.getElementById('formError').style.display = 'block';
+      btnNext.textContent = I18N[curLang()].retry;
+      btnNext.disabled = false;
+      return;
+    }
+
+    document.getElementById('formError').style.display = 'none';
+    document.getElementById('diagForm').style.display = 'none';
+    document.getElementById('formNav').style.display = 'none';
+    document.getElementById('progressBar').parentElement.parentElement.style.display = 'none';
+    document.querySelector('.form-card-header').style.display = 'none';
+    document.getElementById('successDetail').textContent =
+      data.format === 'Appel 20 minutes'
+        ? I18N[curLang()].successCall
+        : I18N[curLang()].successMail;
+    document.getElementById('successScreen').classList.add('active');
+  }
+
+  document.querySelector('.hero-line').style.opacity = '0';
+  setTimeout(() => {
+    document.querySelector('.hero-line').style.transition = 'opacity 0.5s 0.65s';
+    document.querySelector('.hero-line').style.opacity = '0.5';
+  }, 100);
+
+  /* LANG TOGGLE */
+  (function () {
+    const ATTRS = ['placeholder', 'title', 'content'];
+    function applyLang(lang) {
+      document.documentElement.lang = lang;
+      document.querySelectorAll('[lang="fr"],[lang="en"]').forEach(el => {
+        el.hidden = el.getAttribute('lang') !== lang;
+      });
+      ATTRS.forEach(attr => {
+        document.querySelectorAll('[data-en-' + attr + ']').forEach(el => {
+          if (el.dataset.frFallback === undefined) el.dataset.frFallback = el.getAttribute(attr) || '';
+          el.setAttribute(attr, lang === 'en' ? el.getAttribute('data-en-' + attr) : el.dataset.frFallback);
+        });
+      });
+      document.querySelectorAll('option[data-en]').forEach(opt => {
+        if (opt.dataset.frFallback === undefined) opt.dataset.frFallback = opt.textContent;
+        opt.textContent = lang === 'en' ? opt.dataset.en : opt.dataset.frFallback;
+      });
+      const titleEl = document.querySelector('title[data-en]');
+      if (titleEl) document.title = lang === 'en' ? titleEl.dataset.en : titleEl.dataset.fr;
+      document.querySelectorAll('.lang-toggle').forEach(btn => {
+        btn.setAttribute('aria-label', lang === 'fr' ? 'Switch to English' : 'Passer en français');
+        const fr = btn.querySelector('.flag-fr'), en = btn.querySelector('.flag-en');
+        if (fr) fr.hidden = lang !== 'en';
+        if (en) en.hidden = lang !== 'fr';
+      });
+      localStorage.setItem('lc-lang', lang);
+      refreshDynamicText();
+    }
+    document.getElementById('langToggle').addEventListener('click', () => {
+      applyLang(document.documentElement.lang === 'fr' ? 'en' : 'fr');
+    });
+    applyLang(localStorage.getItem('lc-lang') === 'en' ? 'en' : 'fr');
+  })();
+</script>
+</body>
+</html>

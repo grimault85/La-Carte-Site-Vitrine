@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-fr="Conditions Générales de Vente | La Carte — Conseil CHR" data-en="Terms and Conditions of Sale | La Carte — Hospitality Consulting">Conditions Générales de Vente | La Carte — Conseil CHR</title>
+    <meta name="robots" content="noindex, follow" />
+    <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../assets/css/styles.css" />
+    <style>
+      .legal-wrap { max-width: 760px; margin: 0 auto; padding: 120px clamp(20px,4vw,56px) 80px; }
+      .legal-kicker { font-size: 10px; font-weight: 500; letter-spacing: .2em; text-transform: uppercase; color: var(--gold); margin-bottom: 6px; }
+      .legal-subtitle { font-size: 11px; color: var(--dim); letter-spacing: .04em; margin-bottom: 18px; }
+      .legal-title { font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: clamp(34px,5vw,56px); line-height: 1.05; letter-spacing: -.02em; color: var(--cream); margin-bottom: 12px; }
+      .legal-title em { font-style: italic; }
+      .legal-preambule { font-size: 14px; line-height: 1.8; color: rgba(238,230,201,.6); margin-bottom: 48px; padding-bottom: 40px; border-bottom: 1px solid var(--b); }
+      .toc { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 32px; margin-bottom: 48px; padding-bottom: 40px; border-bottom: 1px solid var(--b); }
+      .toc-item { display: flex; gap: 12px; align-items: baseline; }
+      .toc-n { font-size: 10px; font-weight: 500; letter-spacing: .1em; color: var(--gold); white-space: nowrap; }
+      .toc-l { font-size: 12px; color: var(--dim); }
+      .legal-section { margin-bottom: 40px; padding-bottom: 40px; border-bottom: 1px solid var(--b); }
+      .legal-section:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+      .legal-section h2 { display: flex; gap: 14px; align-items: baseline; margin-bottom: 16px; }
+      .art-n { font-size: 10px; font-weight: 500; letter-spacing: .12em; color: var(--gold); white-space: nowrap; }
+      .art-t { font-size: 13px; font-weight: 500; letter-spacing: .06em; color: var(--cream); }
+      .legal-section p { font-size: 14px; line-height: 1.8; color: rgba(238,230,201,.72); margin-bottom: 12px; }
+      .legal-section p:last-child { margin-bottom: 0; }
+      .legal-section ul { list-style: none; margin: 10px 0 12px; display: flex; flex-direction: column; gap: 8px; }
+      .legal-section ul li { font-size: 14px; line-height: 1.7; color: rgba(238,230,201,.72); display: grid; grid-template-columns: 16px 1fr; gap: 10px; align-items: baseline; }
+      .legal-section ul li::before { content: '—'; color: var(--gold); font-family: 'Cormorant Garamond', serif; }
+      .legal-section strong { color: var(--cream); font-weight: 400; }
+      .highlight-box { background: rgba(201,168,76,.05); border-left: 2px solid var(--gold); padding: 14px 18px; margin: 14px 0; border-radius: 0 2px 2px 0; }
+      .highlight-box p { font-size: 13px; color: rgba(238,230,201,.6); margin: 0; }
+      .back-link { display: inline-flex; align-items: center; gap: 8px; font-size: 11px; letter-spacing: .06em; color: var(--dim); border-bottom: 1px solid var(--b); padding-bottom: 4px; margin-bottom: 48px; transition: color .2s, border-color .2s; cursor: none; }
+      .back-link:hover { color: var(--cream); border-color: var(--cream); }
+      .identity-block { background: var(--n3); border: 1px solid var(--b); padding: 20px 24px; margin-top: 24px; }
+      .identity-block p { font-size: 13px; color: rgba(238,230,201,.6); margin: 0; line-height: 1.9; }
+      .identity-block strong { color: var(--cream); }
+      /* Art. 02 — Définitions */
+      .legal-section .def-list { list-style: none; margin: 0; display: flex; flex-direction: column; }
+      .legal-section .def-list li { display: grid; grid-template-columns: 140px 1fr; gap: 16px; padding: 11px 0; border-bottom: 1px solid var(--b); align-items: baseline; }
+      .legal-section .def-list li:last-child { border-bottom: none; }
+      .legal-section .def-list li::before { display: none; }
+      .def-term { font-size: 11px; font-weight: 500; letter-spacing: .08em; color: var(--gold); }
+      .def-body { font-size: 14px; color: rgba(238,230,201,.72); line-height: 1.65; }
+      /* Art. 03 — Prestations */
+      .legal-section .offer-list { list-style: none; margin: 14px 0 12px; display: flex; flex-direction: column; gap: 1px; background: var(--b); }
+      .legal-section .offer-list li { display: flex; flex-direction: column; gap: 6px; padding: 18px 20px; background: var(--n3); }
+      .legal-section .offer-list li::before { display: none; }
+      .offer-name { font-size: 12px; font-weight: 500; letter-spacing: .06em; color: var(--cream); }
+      .offer-price { font-family: 'Cormorant Garamond', serif; font-size: 17px; font-weight: 300; color: var(--gold); margin-left: 10px; letter-spacing: 0; }
+      .offer-desc { font-size: 13px; color: rgba(238,230,201,.6); line-height: 1.7; }
+      @media(max-width:600px){ .toc { grid-template-columns: 1fr; } .legal-section .def-list li { grid-template-columns: 1fr; gap: 3px; } }
+      .lang-toggle { width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--b); background: var(--n2); display: flex; align-items: center; justify-content: center; font-size: 15px; line-height: 1; cursor: none; transition: border-color .25s, transform .2s; flex-shrink: 0; padding: 0; overflow: hidden; margin-left: 16px; }
+      .lang-toggle:hover { border-color: var(--gold); transform: scale(1.08); }
+      .lang-toggle span { display: block; pointer-events: none; width: 100%; height: 100%; }
+      .lang-toggle span[hidden] { display: none; }
+      .lang-toggle svg { display: block; width: 100%; height: 100%; }
+    </style>
+  </head>
+  <body>
+    <div id="cd"></div>
+    <div id="cr"></div>
+    <div id="prog"></div>
+    <div id="tov"></div>
+
+    <nav id="nav">
+      <a href="../index.html" class="nl">LA <span>CARTE</span></a>
+      <div class="nlinks">
+        <a href="../index.html#approche"><span lang="fr">Approche</span><span lang="en" hidden>Approach</span></a>
+        <a href="../index.html#offres"><span lang="fr">Offres</span><span lang="en" hidden>Services</span></a>
+        <a href="../index.html#process"><span lang="fr">Process</span><span lang="en" hidden>Process</span></a>
+        <a href="../index.html#about"><span lang="fr">À propos</span><span lang="en" hidden>About</span></a>
+      </div>
+      <a href="https://tally.so/r/yPEdNg" target="_blank" rel="noopener noreferrer" class="ncta mag"><span lang="fr">Prendre contact</span><span lang="en" hidden>Get in touch</span></a>
+      <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch to English">
+        <span class="flag-fr" aria-hidden="true"><svg viewBox="0 0 3 2" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><rect width="1" height="2" fill="#0055A4"/><rect x="1" width="1" height="2" fill="#F5F5F5"/><rect x="2" width="1" height="2" fill="#EF4135"/></svg></span>
+        <span class="flag-en" aria-hidden="true" hidden><svg viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><rect width="60" height="30" fill="#00247d"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#cf142b" stroke-width="2"/><path d="M30,0 V30 M0,15 H60" stroke="#fff" stroke-width="10"/><path d="M30,0 V30 M0,15 H60" stroke="#cf142b" stroke-width="6"/></svg></span>
+      </button>
+    </nav>
+
+    <main>
+      <div class="legal-wrap">
+        <a href="../index.html" class="back-link"><span lang="fr">← Retour au site</span><span lang="en" hidden>← Back to site</span></a>
+        <p class="legal-kicker"><span lang="fr">Document contractuel</span><span lang="en" hidden>Contractual document</span></p>
+        <h1 class="legal-title"><span lang="fr">Conditions Générales<br /><em>de Vente</em></span><span lang="en" hidden>Terms and Conditions<br /><em>of Sale</em></span></h1>
+        <p class="legal-subtitle"><span lang="fr">Version Avril 2025 — Applicables à toutes les prestations La Carte</span><span lang="en" hidden>April 2025 Version — Applicable to all La Carte services</span></p>
+
+        <p class="legal-preambule">
+          <span lang="fr">Les présentes Conditions Générales de Vente (CGV) régissent l'ensemble des prestations de conseil proposées par La Carte (ci-après « le Prestataire »), exercée sous le statut d'auto-entrepreneur par Anthony Grimault, à toute personne physique ou morale exploitant un établissement du secteur CHR (ci-après « le Client »). Toute acceptation d'un devis emporte acceptation pleine et entière des présentes CGV, sans restriction ni réserve.</span>
+          <span lang="en" hidden>These Terms and Conditions of Sale ("Terms") govern all consulting services offered by La Carte (hereinafter "the Provider"), operated under the sole proprietor (auto-entrepreneur) status by Anthony Grimault, to any individual or legal entity operating a hospitality (CHR) establishment (hereinafter "the Client"). Acceptance of a quote constitutes full and unconditional acceptance of these Terms, without restriction or reservation.</span>
+        </p>
+
+        <div class="toc">
+          <div class="toc-item"><span class="toc-n">Art. 01</span><span class="toc-l"><span lang="fr">Objet et champ d'application</span><span lang="en" hidden>Purpose and scope</span></span></div>
+          <div class="toc-item"><span class="toc-n">Art. 09</span><span class="toc-l"><span lang="fr">Obligations du Client</span><span lang="en" hidden>Client obligations</span></span></div>
+          <div class="toc-item"><span class="toc-n">Art. 02</span><span class="toc-l"><span lang="fr">Définitions</span><span lang="en" hidden>Definitions</span></span></div>
+          <div class="toc-item"><span class="toc-n">Art. 10</span><span class="toc-l"><span lang="fr">Confidentialité et protection des données</span><span lang="en" hidden>Confidentiality and data protection</span></span></div>
+          <div class="toc-item"><span class="toc-n">Art. 03</span><span class="toc-l"><span lang="fr">Prestations proposées</span><span lang="en" hidden>Services offered</span></span></div>
+          <div class="toc-item"><span class="toc-n">Art. 11</span><span class="toc-l"><span lang="fr">Propriété intellectuelle</span><span lang="en" hidden>Intellectual property</span></span></div>
+          <div class="toc-item"><span class="toc-n">Art. 04</span><span class="toc-l"><span lang="fr">Formation du contrat</span><span lang="en" hidden>Formation of the contract</span></span></div>
+          <div class="toc-item"><span class="toc-n">Art. 12</span><span class="toc-l"><span lang="fr">Responsabilité et limitations</span><span lang="en" hidden>Liability and limitations</span></span></div>
+          <div class="toc-item"><span class="toc-n">Art. 05</span><span class="toc-l"><span lang="fr">Tarifs et conditions tarifaires</span><span lang="en" hidden>Pricing and pricing terms</span></span></div>
+          <div class="toc-item"><span class="toc-n">Art. 13</span><span class="toc-l"><span lang="fr">Droit de rétractation</span><span lang="en" hidden>Right of withdrawal</span></span></div>
+          <div class="toc-item"><span class="toc-n">Art. 06</span><span class="toc-l"><span lang="fr">Modalités de paiement</span><span lang="en" hidden>Payment terms</span></span></div>
+          <div class="toc-item"><span class="toc-n">Art. 14</span><span class="toc-l"><span lang="fr">Résiliation</span><span lang="en" hidden>Termination</span></span></div>
+          <div class="toc-item"><span class="toc-n">Art. 07</span><span class="toc-l"><span lang="fr">Délais de livraison et pénalités</span><span lang="en" hidden>Delivery times and penalties</span></span></div>
+          <div class="toc-item"><span class="toc-n">Art. 15</span><span class="toc-l"><span lang="fr">Droit applicable et litiges</span><span lang="en" hidden>Governing law and disputes</span></span></div>
+          <div class="toc-item"><span class="toc-n">Art. 08</span><span class="toc-l"><span lang="fr">Obligations du Prestataire</span><span lang="en" hidden>Provider obligations</span></span></div>
+          <div class="toc-item"><span class="toc-n">Art. 16</span><span class="toc-l"><span lang="fr">Dispositions diverses</span><span lang="en" hidden>Miscellaneous provisions</span></span></div>
+        </div>
+
+        <div class="legal-section">
+          <h2><span class="art-n">Art. 01</span><span class="art-t"><span lang="fr">Objet et champ d'application</span><span lang="en" hidden>Purpose and scope</span></span></h2>
+          <p><span lang="fr">Les présentes CGV ont pour objet de définir les droits et obligations des parties dans le cadre de la fourniture de prestations de conseil en ingénierie de menu et optimisation financière pour les établissements du secteur CHR (cafés, hôtels, restaurants, bars, brasseries).</span><span lang="en" hidden>These Terms define the rights and obligations of the parties in connection with the provision of menu engineering and financial optimization consulting services for hospitality (CHR) establishments (cafés, hotels, restaurants, bars, brasseries).</span></p>
+          <p><span lang="fr">Ces prestations sont exclusivement réalisées à distance (télétravail). Elles n'incluent aucune intervention physique sur site, ni aucun accompagnement opérationnel (HACCP, management d'équipe, travaux, marketing digital), sauf accord écrit préalable.</span><span lang="en" hidden>These services are provided exclusively remotely. They do not include any on-site physical intervention, nor any operational support (HACCP, team management, renovation work, digital marketing), unless otherwise agreed in writing.</span></p>
+          <div class="highlight-box"><p><span lang="fr">Le Prestataire intervient uniquement sur les dimensions analytiques et stratégiques de la carte et de la rentabilité. Toute recommandation constitue un avis professionnel et non une garantie de résultat.</span><span lang="en" hidden>The Provider works exclusively on the analytical and strategic dimensions of the menu and profitability. Any recommendation constitutes professional advice, not a guarantee of results.</span></p></div>
+        </div>
+
+        <div class="legal-section">
+          <h2><span class="art-n">Art. 02</span><span class="art-t"><span lang="fr">Définitions</span><span lang="en" hidden>Definitions</span></span></h2>
+          <ul class="def-list">
+            <li><span class="def-term"><span lang="fr">Prestataire</span><span lang="en" hidden>Provider</span></span><span class="def-body"><span lang="fr">La Carte — Anthony Grimault, auto-entrepreneur, conseil CHR.</span><span lang="en" hidden>La Carte — Anthony Grimault, sole proprietor, hospitality consulting.</span></span></li>
+            <li><span class="def-term"><span lang="fr">Client</span><span lang="en" hidden>Client</span></span><span class="def-body"><span lang="fr">Toute personne physique ou morale ayant accepté un devis La Carte.</span><span lang="en" hidden>Any individual or legal entity that has accepted a La Carte quote.</span></span></li>
+            <li><span class="def-term"><span lang="fr">Prestation</span><span lang="en" hidden>Service</span></span><span class="def-body"><span lang="fr">Service de conseil tel que défini dans le devis accepté.</span><span lang="en" hidden>Consulting service as defined in the accepted quote.</span></span></li>
+            <li><span class="def-term"><span lang="fr">Livrable</span><span lang="en" hidden>Deliverable</span></span><span class="def-body"><span lang="fr">Tout document produit par le Prestataire (rapport PDF, dashboard Excel, etc.).</span><span lang="en" hidden>Any document produced by the Provider (PDF report, Excel dashboard, etc.).</span></span></li>
+            <li><span class="def-term"><span lang="fr">Données client</span><span lang="en" hidden>Client data</span></span><span class="def-body"><span lang="fr">Tout document, chiffre ou information transmis par le Client aux fins d'analyse.</span><span lang="en" hidden>Any document, figure or information provided by the Client for analysis purposes.</span></span></li>
+            <li><span class="def-term"><span lang="fr">Mission</span><span lang="en" hidden>Engagement</span></span><span class="def-body"><span lang="fr">Ensemble de la prestation depuis la signature du devis jusqu'à la remise du livrable final.</span><span lang="en" hidden>The entire service from the signing of the quote to the delivery of the final deliverable.</span></span></li>
+          </ul>
+        </div>
+
+        <div class="legal-section">
+          <h2><span class="art-n">Art. 03</span><span class="art-t"><span lang="fr">Prestations proposées</span><span lang="en" hidden>Services offered</span></span></h2>
+          <p><span lang="fr">La Carte propose trois niveaux de prestation, détaillés dans chaque devis :</span><span lang="en" hidden>La Carte offers three levels of service, detailed in each quote:</span></p>
+          <ul class="offer-list">
+            <li>
+              <span class="offer-name"><span lang="fr">Audit Menu</span><span lang="en" hidden>Menu Audit</span><span class="offer-price">490–790 €</span></span>
+              <span class="offer-desc"><span lang="fr">Analyse de la carte, matrice menu engineering, recommandations de re-pricing et plan d'action. Délai de livraison : 7 jours ouvrés.</span><span lang="en" hidden>Menu analysis, menu engineering matrix, re-pricing recommendations and action plan. Delivery time: 7 business days.</span></span>
+            </li>
+            <li>
+              <span class="offer-name"><span lang="fr">Audit Complet</span><span lang="en" hidden>Full Audit</span><span class="offer-price">990–1 490 €</span></span>
+              <span class="offer-desc"><span lang="fr">Audit Menu augmenté de l'analyse financière complète (CMV, tickets Z, seuil de rentabilité, fournisseurs). Dashboard Excel livré. Délai de livraison : 10 jours ouvrés.</span><span lang="en" hidden>Menu Audit plus a complete financial analysis (COGS, end-of-day receipts, break-even point, suppliers). Excel dashboard delivered. Delivery time: 10 business days.</span></span>
+            </li>
+            <li>
+              <span class="offer-name"><span lang="fr">Retainer Mensuel</span><span lang="en" hidden>Monthly Retainer</span><span class="offer-price">490–690 €/mois</span></span>
+              <span class="offer-desc"><span lang="fr">Accompagnement continu avec revue mensuelle des indicateurs, rapport synthétique PDF, visio de suivi et accès email illimité. Engagement minimum de 3 mois.</span><span lang="en" hidden>Ongoing support with a monthly review of key indicators, a summary PDF report, a follow-up video call and unlimited email access. 3-month minimum commitment.</span></span>
+            </li>
+          </ul>
+          <p><span lang="fr">Le périmètre exact de chaque mission est défini par le devis signé. En cas de discordance entre le devis et les présentes CGV, le devis prévaut.</span><span lang="en" hidden>The exact scope of each engagement is defined by the signed quote. In case of discrepancy between the quote and these Terms, the quote prevails.</span></p>
+        </div>
+
+        <div class="legal-section">
+          <h2><span class="art-n">Art. 04</span><span class="art-t"><span lang="fr">Formation du contrat</span><span lang="en" hidden>Formation of the contract</span></span></h2>
+          <p><span lang="fr">Le contrat est formé par la réunion des trois conditions suivantes, dans cet ordre :</span><span lang="en" hidden>The contract is formed once the following three conditions are met, in this order:</span></p>
+          <ul>
+            <li><span lang="fr">Transmission par le Client du devis signé (signature manuscrite, électronique ou mention « Bon pour accord »).</span><span lang="en" hidden>The Client sends the signed quote (handwritten signature, electronic signature, or the words "Approved").</span></li>
+            <li><span lang="fr">Règlement de l'acompte de 50 % prévu à l'article 06.</span><span lang="en" hidden>Payment of the 50% deposit specified in Article 06.</span></li>
+            <li><span lang="fr">Accusé de réception écrit du Prestataire confirmant le démarrage de la mission.</span><span lang="en" hidden>Written acknowledgment from the Provider confirming the start of the engagement.</span></li>
+          </ul>
+          <p><span lang="fr">Le devis est valable 30 jours à compter de sa date d'émission. Passé ce délai, le Prestataire se réserve le droit de réévaluer les conditions tarifaires.</span><span lang="en" hidden>The quote is valid for 30 days from its date of issue. After this period, the Provider reserves the right to reassess the pricing terms.</span></p>
+        </div>
+
+        <div class="legal-section">
+          <h2><span class="art-n">Art. 05</span><span class="art-t"><span lang="fr">Tarifs et conditions tarifaires</span><span lang="en" hidden>Pricing and pricing terms</span></span></h2>
+          <p><span lang="fr">Les tarifs sont exprimés en euros HT. Le Prestataire n'est pas assujetti à la TVA en application de l'article 293 B du Code général des impôts (régime auto-entrepreneur). Aucune TVA n'est donc facturée.</span><span lang="en" hidden>Prices are stated in euros, excluding VAT. The Provider is not subject to VAT pursuant to Article 293 B of the French General Tax Code (sole proprietor / micro-entrepreneur regime). No VAT is therefore charged.</span></p>
+          <p><span lang="fr">Les tarifs peuvent être révisés à tout moment pour les nouveaux devis. Les devis acceptés restent soumis aux tarifs convenus, sans rétroactivité.</span><span lang="en" hidden>Prices may be revised at any time for new quotes. Accepted quotes remain subject to the agreed pricing, with no retroactive effect.</span></p>
+          <p><span lang="fr">Toute demande de prestation hors périmètre initial (analyses supplémentaires, données additionnelles, extension de la mission) fera l'objet d'un avenant tarifé et soumis à acceptation avant exécution.</span><span lang="en" hidden>Any request for services outside the initial scope (additional analyses, additional data, extension of the engagement) will be the subject of a priced amendment, subject to acceptance before execution.</span></p>
+        </div>
+
+        <div class="legal-section">
+          <h2><span class="art-n">Art. 06</span><span class="art-t"><span lang="fr">Modalités de paiement</span><span lang="en" hidden>Payment terms</span></span></h2>
+          <p><strong><span lang="fr">Pour les prestations ponctuelles (Audit Menu, Audit Complet) :</span><span lang="en" hidden>For one-off services (Menu Audit, Full Audit):</span></strong></p>
+          <ul>
+            <li><span lang="fr">Acompte de 50 % à la signature du devis, avant tout démarrage de mission.</span><span lang="en" hidden>50% deposit upon signing the quote, before any engagement begins.</span></li>
+            <li><span lang="fr">Solde de 50 % à la remise du livrable final, avant la visio de restitution.</span><span lang="en" hidden>50% balance upon delivery of the final deliverable, before the debrief video call.</span></li>
+          </ul>
+          <p><strong><span lang="fr">Pour le Retainer Mensuel :</span><span lang="en" hidden>For the Monthly Retainer:</span></strong></p>
+          <ul>
+            <li><span lang="fr">Facturation mensuelle à terme échu, payable sous 15 jours.</span><span lang="en" hidden>Monthly billing in arrears, payable within 15 days.</span></li>
+            <li><span lang="fr">Tout mois commencé est dû intégralement.</span><span lang="en" hidden>Any month started is due in full.</span></li>
+          </ul>
+          <p><span lang="fr">Modes de paiement acceptés : virement bancaire (IBAN communiqué à la signature) et chèque à l'ordre de Anthony Grimault. Aucun escompte pour paiement anticipé.</span><span lang="en" hidden>Accepted payment methods: bank transfer (IBAN provided upon signing) and check payable to Anthony Grimault. No discount for early payment.</span></p>
+          <div class="highlight-box"><p><span lang="fr">Tout retard de paiement entraîne l'application de pénalités égales à 3 fois le taux d'intérêt légal en vigueur, calculées par jour de retard, ainsi qu'une indemnité forfaitaire de recouvrement de 40 € (art. L.441-10 du Code de commerce).</span><span lang="en" hidden>Any late payment results in penalties equal to 3 times the current legal interest rate, calculated per day of delay, as well as a flat-rate collection fee of €40 (Art. L.441-10 of the French Commercial Code).</span></p></div>
+        </div>
+
+        <div class="legal-section">
+          <h2><span class="art-n">Art. 07</span><span class="art-t"><span lang="fr">Délais de livraison et pénalités</span><span lang="en" hidden>Delivery times and penalties</span></span></h2>
+          <p><span lang="fr">Les délais de livraison indiqués dans le devis sont calculés en jours ouvrés à compter de la réception de l'intégralité des données requises. Tout retard de transmission des données par le Client suspend les délais.</span><span lang="en" hidden>The delivery times stated in the quote are calculated in business days from receipt of all required data. Any delay in the Client providing data suspends these timeframes.</span></p>
+          <p><span lang="fr">En cas de retard imputable au Prestataire, le Client bénéficie d'une réduction automatique de 10 % du montant TTC par jour ouvré de retard, plafonnée à 30 % du montant total de la prestation.</span><span lang="en" hidden>In the event of a delay attributable to the Provider, the Client is entitled to an automatic 10% discount on the total amount per business day of delay, capped at 30% of the total service amount.</span></p>
+          <p><span lang="fr">Les cas de force majeure (maladie du Prestataire, défaillance technique majeure, sinistre) suspendent les délais de plein droit, sous réserve d'information du Client dans les 24h.</span><span lang="en" hidden>Force majeure events (illness of the Provider, major technical failure, disaster) automatically suspend timeframes, provided the Client is informed within 24 hours.</span></p>
+        </div>
+
+        <div class="legal-section">
+          <h2><span class="art-n">Art. 08</span><span class="art-t"><span lang="fr">Obligations du Prestataire</span><span lang="en" hidden>Provider obligations</span></span></h2>
+          <ul>
+            <li><span lang="fr">Réaliser les prestations avec le soin et le professionnalisme attendus d'un consultant CHR expérimenté.</span><span lang="en" hidden>Perform the services with the care and professionalism expected of an experienced hospitality consultant.</span></li>
+            <li><span lang="fr">Respecter les délais contractuels ou en informer le Client sans délai.</span><span lang="en" hidden>Meet contractual deadlines or inform the Client without delay.</span></li>
+            <li><span lang="fr">N'intégrer dans les rapports que des données vérifiées et sourcées. Toute donnée absente ou non fiable est signalée explicitement.</span><span lang="en" hidden>Only include verified, sourced data in reports. Any missing or unreliable data is explicitly flagged.</span></li>
+            <li><span lang="fr">Maintenir la confidentialité absolue de toutes les données transmises par le Client.</span><span lang="en" hidden>Maintain absolute confidentiality of all data provided by the Client.</span></li>
+            <li><span lang="fr">Être en mesure de justifier chaque recommandation par une donnée chiffrée issue des documents transmis.</span><span lang="en" hidden>Be able to justify each recommendation with a figure drawn from the documents provided.</span></li>
+            <li><span lang="fr">Informer le Client si le périmètre de la mission évolue en cours d'exécution.</span><span lang="en" hidden>Inform the Client if the scope of the engagement changes during execution.</span></li>
+          </ul>
+        </div>
+
+        <div class="legal-section">
+          <h2><span class="art-n">Art. 09</span><span class="art-t"><span lang="fr">Obligations du Client</span><span lang="en" hidden>Client obligations</span></span></h2>
+          <ul>
+            <li><span lang="fr">Transmettre des données exactes, complètes et à jour dans les délais convenus.</span><span lang="en" hidden>Provide accurate, complete and up-to-date data within the agreed timeframes.</span></li>
+            <li><span lang="fr">Répondre aux demandes de clarification du Prestataire sous 48h ouvrées.</span><span lang="en" hidden>Respond to the Provider's requests for clarification within 48 business hours.</span></li>
+            <li><span lang="fr">Régler les factures aux échéances convenues.</span><span lang="en" hidden>Pay invoices by the agreed due dates.</span></li>
+            <li><span lang="fr">Ne pas utiliser les livrables à des fins contraires à la loi ou à l'éthique.</span><span lang="en" hidden>Not use the deliverables for purposes contrary to law or ethics.</span></li>
+            <li><span lang="fr">Informer le Prestataire de tout changement significatif dans l'activité susceptible d'affecter la mission.</span><span lang="en" hidden>Inform the Provider of any significant change in the business that could affect the engagement.</span></li>
+            <li><span lang="fr">S'abstenir de diffuser les livrables à des tiers sans accord écrit préalable du Prestataire.</span><span lang="en" hidden>Refrain from sharing the deliverables with third parties without the Provider's prior written consent.</span></li>
+          </ul>
+        </div>
+
+        <div class="legal-section">
+          <h2><span class="art-n">Art. 10</span><span class="art-t"><span lang="fr">Confidentialité et protection des données</span><span lang="en" hidden>Confidentiality and data protection</span></span></h2>
+          <p><span lang="fr">Le Prestataire s'engage à traiter avec la plus stricte confidentialité l'ensemble des informations transmises par le Client (données financières, commerciales, opérationnelles). Ces informations ne seront en aucun cas partagées avec des tiers, cédées, vendues ou utilisées à d'autres fins que l'exécution de la mission.</span><span lang="en" hidden>The Provider undertakes to treat all information provided by the Client (financial, commercial, operational data) with the strictest confidentiality. This information will never be shared with third parties, transferred, sold or used for purposes other than carrying out the engagement.</span></p>
+          <p><span lang="fr">Un accord de non-divulgation (NDA) peut être signé sur demande du Client avant tout échange de données sensibles. Cette demande doit être formulée avant le démarrage de la mission.</span><span lang="en" hidden>A non-disclosure agreement (NDA) can be signed at the Client's request before any exchange of sensitive data. This request must be made before the engagement begins.</span></p>
+          <p><span lang="fr">Conformément au Règlement Général sur la Protection des Données (RGPD — UE 2016/679), le Client dispose d'un droit d'accès, de rectification et de suppression des données personnelles le concernant, qu'il peut exercer par email à l'adresse du Prestataire.</span><span lang="en" hidden>In accordance with the General Data Protection Regulation (GDPR — EU 2016/679), the Client has the right to access, rectify and delete their personal data, which they may exercise by emailing the Provider.</span></p>
+          <p><span lang="fr">Les données transmises sont conservées pour la durée nécessaire à l'exécution des obligations contractuelles, puis archivées pour une durée maximale de 3 ans.</span><span lang="en" hidden>Data provided is kept for as long as necessary to fulfill contractual obligations, then archived for a maximum of 3 years.</span></p>
+        </div>
+
+        <div class="legal-section">
+          <h2><span class="art-n">Art. 11</span><span class="art-t"><span lang="fr">Propriété intellectuelle</span><span lang="en" hidden>Intellectual property</span></span></h2>
+          <p><span lang="fr">Les livrables produits par le Prestataire (rapports PDF, dashboards Excel, recommandations, analyses) constituent des œuvres de l'esprit au sens du Code de la propriété intellectuelle.</span><span lang="en" hidden>The deliverables produced by the Provider (PDF reports, Excel dashboards, recommendations, analyses) constitute original works within the meaning of the French Intellectual Property Code.</span></p>
+          <p><span lang="fr">À complet paiement des sommes dues, le Client se voit accorder une licence d'utilisation non exclusive, non cessible et limitée à son usage interne. Cette licence n'emporte pas cession des droits d'auteur.</span><span lang="en" hidden>Upon full payment of the amounts due, the Client is granted a non-exclusive, non-transferable license limited to internal use. This license does not transfer copyright ownership.</span></p>
+          <p><span lang="fr">Le Client s'interdit notamment de : revendre les livrables, les transmettre à des concurrents du Prestataire, les exploiter dans le cadre d'une activité de conseil, ou les reproduire partiellement ou totalement sans autorisation écrite.</span><span lang="en" hidden>The Client shall not, in particular: resell the deliverables, share them with competitors of the Provider, use them as part of a consulting business, or reproduce them in whole or in part without written authorization.</span></p>
+          <p><span lang="fr">Les méthodes, outils et méthodologies utilisés par le Prestataire restent sa propriété exclusive, indépendamment des données fournies par le Client.</span><span lang="en" hidden>The methods, tools and methodologies used by the Provider remain its exclusive property, regardless of the data supplied by the Client.</span></p>
+        </div>
+
+        <div class="legal-section">
+          <h2><span class="art-n">Art. 12</span><span class="art-t"><span lang="fr">Responsabilité et limitations</span><span lang="en" hidden>Liability and limitations</span></span></h2>
+          <p><span lang="fr">Le Prestataire est tenu à une obligation de moyens et non de résultat. Les recommandations formulées reposent sur les données transmises par le Client et les standards du secteur CHR. Elles ne constituent pas une garantie de résultat économique ou commercial.</span><span lang="en" hidden>The Provider is bound by a best-efforts obligation, not an obligation of result. Recommendations are based on data provided by the Client and hospitality industry standards. They do not constitute a guarantee of economic or commercial results.</span></p>
+          <p><span lang="fr">La responsabilité du Prestataire ne saurait être engagée en cas de :</span><span lang="en" hidden>The Provider's liability cannot be engaged in the event of:</span></p>
+          <ul>
+            <li><span lang="fr">Données transmises incomplètes, erronées ou falsifiées par le Client.</span><span lang="en" hidden>Data provided by the Client that is incomplete, incorrect or falsified.</span></li>
+            <li><span lang="fr">Non-application des recommandations par le Client.</span><span lang="en" hidden>The Client's failure to implement the recommendations.</span></li>
+            <li><span lang="fr">Événements extérieurs affectant l'activité (conjoncture économique, sinistres, changements réglementaires).</span><span lang="en" hidden>External events affecting the business (economic conditions, disasters, regulatory changes).</span></li>
+            <li><span lang="fr">Pertes indirectes ou préjudices consécutifs à l'utilisation des livrables.</span><span lang="en" hidden>Indirect losses or damages resulting from the use of the deliverables.</span></li>
+          </ul>
+          <p><span lang="fr">En toute hypothèse, la responsabilité du Prestataire est limitée au montant effectivement perçu au titre de la prestation concernée.</span><span lang="en" hidden>In all cases, the Provider's liability is limited to the amount actually received for the service in question.</span></p>
+        </div>
+
+        <div class="legal-section">
+          <h2><span class="art-n">Art. 13</span><span class="art-t"><span lang="fr">Droit de rétractation</span><span lang="en" hidden>Right of withdrawal</span></span></h2>
+          <p><span lang="fr">Dans le cadre d'une relation B2B (professionnel à professionnel), le droit de rétractation légal de 14 jours prévu pour les consommateurs ne s'applique pas.</span><span lang="en" hidden>As this is a B2B relationship (business to business), the statutory 14-day right of withdrawal available to consumers does not apply.</span></p>
+          <p><span lang="fr">Toutefois, le Prestataire accorde, à titre commercial, un délai de 48h après la signature du devis pour annulation sans frais, à condition qu'aucune prestation n'ait débuté. Passé ce délai ou en cas de démarrage de mission, l'acompte reste acquis au Prestataire.</span><span lang="en" hidden>However, as a commercial courtesy, the Provider grants a 48-hour window after signing the quote for free-of-charge cancellation, provided no work has begun. After this period, or if the engagement has started, the deposit is retained by the Provider.</span></p>
+        </div>
+
+        <div class="legal-section">
+          <h2><span class="art-n">Art. 14</span><span class="art-t"><span lang="fr">Résiliation</span><span lang="en" hidden>Termination</span></span></h2>
+          <p><strong><span lang="fr">Prestations ponctuelles (Audit Menu, Audit Complet) :</span><span lang="en" hidden>One-off services (Menu Audit, Full Audit):</span></strong> <span lang="fr">une fois la mission démarrée, toute résiliation à l'initiative du Client entraîne le versement d'une indemnité égale à 50 % du montant restant dû, en sus de l'acompte déjà versé.</span><span lang="en" hidden>once the engagement has started, any termination initiated by the Client results in the payment of compensation equal to 50% of the remaining balance due, in addition to the deposit already paid.</span></p>
+          <p><strong><span lang="fr">Retainer Mensuel :</span><span lang="en" hidden>Monthly Retainer:</span></strong> <span lang="fr">résiliation possible avec un préavis de 30 jours calendaires, par email avec accusé de réception. Tout mois commencé est facturé intégralement. L'engagement minimum de 3 mois doit être honoré.</span><span lang="en" hidden>termination possible with 30 calendar days' notice, by email with acknowledgment of receipt. Any month started is billed in full. The 3-month minimum commitment must be honored.</span></p>
+          <p><span lang="fr">Le Prestataire se réserve le droit de résilier toute mission de plein droit, sans indemnité, en cas de : non-paiement, transmission de données frauduleuses, comportement abusif ou irrespect manifeste.</span><span lang="en" hidden>The Provider reserves the right to terminate any engagement automatically, without compensation, in the event of: non-payment, submission of fraudulent data, abusive behavior, or blatant disrespect.</span></p>
+        </div>
+
+        <div class="legal-section">
+          <h2><span class="art-n">Art. 15</span><span class="art-t"><span lang="fr">Droit applicable et règlement des litiges</span><span lang="en" hidden>Governing law and dispute resolution</span></span></h2>
+          <p><span lang="fr">Les présentes CGV sont soumises au droit français. En cas de litige relatif à leur interprétation ou à leur exécution, les parties s'engagent à rechercher une solution amiable avant tout recours judiciaire.</span><span lang="en" hidden>These Terms are governed by French law. In the event of a dispute relating to their interpretation or performance, the parties agree to seek an amicable solution before any legal action.</span></p>
+          <p><span lang="fr">À défaut d'accord amiable dans un délai de 30 jours à compter de la notification du différend, le litige sera soumis aux tribunaux compétents du ressort du domicile professionnel du Prestataire.</span><span lang="en" hidden>Failing an amicable agreement within 30 days of notification of the dispute, the matter will be submitted to the courts having jurisdiction over the Provider's registered place of business.</span></p>
+        </div>
+
+        <div class="legal-section">
+          <h2><span class="art-n">Art. 16</span><span class="art-t"><span lang="fr">Dispositions diverses</span><span lang="en" hidden>Miscellaneous provisions</span></span></h2>
+          <ul>
+            <li><span lang="fr">Si une clause des présentes CGV est déclarée nulle ou inapplicable, les autres clauses restent en vigueur.</span><span lang="en" hidden>If any clause of these Terms is declared void or unenforceable, the remaining clauses remain in effect.</span></li>
+            <li><span lang="fr">Le fait pour le Prestataire de ne pas se prévaloir d'une clause ne vaut pas renonciation à s'en prévaloir ultérieurement.</span><span lang="en" hidden>The Provider's failure to invoke a clause does not constitute a waiver of the right to invoke it later.</span></li>
+            <li><span lang="fr">Les présentes CGV peuvent être modifiées à tout moment. La version applicable est celle en vigueur à la date d'acceptation du devis.</span><span lang="en" hidden>These Terms may be amended at any time. The applicable version is the one in effect on the date the quote is accepted.</span></li>
+            <li><span lang="fr">Toute communication officielle entre les parties s'effectue par email avec accusé de réception ou par lettre recommandée.</span><span lang="en" hidden>Any official communication between the parties shall be made by email with acknowledgment of receipt or by registered letter.</span></li>
+          </ul>
+        </div>
+
+        <div class="identity-block">
+          <p>
+            <span lang="fr"><strong>Anthony Grimault · La Carte — Conseil Restaurant · Auto-entrepreneur</strong><br />
+            SIRET : 95099846800025 · contact@lacarte-conseil.fr · TVA non applicable — Art. 293 B du CGI<br />
+            <span style="font-size:11px;color:var(--dim);">Version Avril 2025 · Document confidentiel</span></span>
+            <span lang="en" hidden><strong>Anthony Grimault · La Carte — Restaurant Consulting · Sole Proprietor</strong><br />
+            SIRET: 95099846800025 · contact@lacarte-conseil.fr · VAT not applicable — Art. 293 B of the French Tax Code<br />
+            <span style="font-size:11px;color:var(--dim);">April 2025 Version · Confidential document</span></span>
+          </p>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="fi">
+        <div class="flo">LA CARTE</div>
+        <div class="fc">
+          <span lang="fr">© 2025 La Carte — Conseil Restaurant · Anthony Grimault · Auto-entrepreneur</span>
+          <span lang="en" hidden>© 2025 La Carte — Restaurant Consulting · Anthony Grimault · Sole Proprietor</span>
+        </div>
+        <div class="fl">
+          <a href="mentions-legales.html"><span lang="fr">Mentions légales</span><span lang="en" hidden>Legal Notice</span></a>
+          <a href="cgv.html"><span lang="fr">CGV</span><span lang="en" hidden>Terms of Sale</span></a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const cd = document.getElementById('cd'), cr = document.getElementById('cr');
+      let mx = 0, my = 0, rx = 0, ry = 0;
+      document.addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; cd.style.left = mx+'px'; cd.style.top = my+'px'; });
+      (function loop() { rx += (mx-rx)*.11; ry += (my-ry)*.11; cr.style.left = rx+'px'; cr.style.top = ry+'px'; requestAnimationFrame(loop); })();
+      document.querySelectorAll('a,button').forEach(el => {
+        el.addEventListener('mouseenter', () => document.body.classList.add('ch'));
+        el.addEventListener('mouseleave', () => document.body.classList.remove('ch'));
+      });
+      const nav = document.getElementById('nav');
+      window.addEventListener('scroll', () => nav.classList.toggle('sc', scrollY > 40), { passive: true });
+      document.querySelectorAll('.mag').forEach(b => {
+        b.addEventListener('mousemove', e => { const r = b.getBoundingClientRect(); b.style.transform = `translate(${(e.clientX-r.left-r.width/2)*.22}px,${(e.clientY-r.top-r.height/2)*.22}px)`; });
+        b.addEventListener('mouseleave', () => { b.style.transform = ''; });
+      });
+
+      /* LANG TOGGLE */
+      (function () {
+        function applyLang(lang) {
+          document.documentElement.lang = lang;
+          document.querySelectorAll('[lang="fr"],[lang="en"]').forEach(el => {
+            el.hidden = el.getAttribute('lang') !== lang;
+          });
+          const titleEl = document.querySelector('title[data-en]');
+          if (titleEl) document.title = lang === 'en' ? titleEl.dataset.en : titleEl.dataset.fr;
+          document.querySelectorAll('.lang-toggle').forEach(btn => {
+            btn.setAttribute('aria-label', lang === 'fr' ? 'Switch to English' : 'Passer en français');
+            const fr = btn.querySelector('.flag-fr'), en = btn.querySelector('.flag-en');
+            if (fr) fr.hidden = lang !== 'en';
+            if (en) en.hidden = lang !== 'fr';
+          });
+          localStorage.setItem('lc-lang', lang);
+        }
+        document.getElementById('langToggle').addEventListener('click', () => {
+          applyLang(document.documentElement.lang === 'fr' ? 'en' : 'fr');
+        });
+        applyLang(localStorage.getItem('lc-lang') === 'en' ? 'en' : 'fr');
+      })();
+    </script>
+  </body>
+</html>

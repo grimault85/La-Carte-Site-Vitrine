@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"c:\\\\Users\\\\GRIMAULT\\\\Documents\\\\Consulting\\\\Site Vitrine v3\" -Recurse -File)",
+      "Bash(Select-Object -ExpandProperty FullName)",
+      "Bash(node test-otherpages.js)",
+      "Bash(git config *)",
+      "Bash(git init *)",
+      "Bash(git branch *)"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\GRIMAULT\\Documents\\Consulting\\Site Vitrine v3\\assets",
+      "c:\\Users\\GRIMAULT\\Documents\\Consulting\\Site Vitrine v3"
+    ]
+  }
+}
